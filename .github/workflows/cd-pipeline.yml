@@ -76,7 +76,7 @@ jobs:
         name: Checkout Repository
         with:
           path: charts
-      - uses: vmware-labs/vmware-image-builder-action@v0
+      - uses: vmware-labs/vmware-image-builder-action@90ab5b51680627fe01ea9b2d9ba5d7c9db4c56bc # v0
         name: Publish ${{ needs.get-chart.outputs.chart }}
         with:
           pipeline: ${{ needs.get-chart.outputs.chart }}/vib-publish.json
